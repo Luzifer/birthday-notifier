@@ -6,7 +6,7 @@ require (
 	github.com/Luzifer/go_helpers/fieldcollection v0.5.5
 	github.com/Luzifer/rconfig/v2 v2.6.4
 	github.com/emersion/go-vcard v0.1.0
-	github.com/emersion/go-webdav v0.8.1
+	github.com/emersion/go-webdav v0.8.2
 	github.com/gregdel/pushover v1.4.0
 	github.com/robfig/cron/v3 v3.0.1
 	github.com/sirupsen/logrus v1.10.2
